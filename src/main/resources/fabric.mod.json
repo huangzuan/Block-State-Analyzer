@@ -5,6 +5,7 @@
   "name": "Block State Analyzer",
   "description": "Reports registered blocks and block states by mod namespace.",
   "environment": "client",
+  "icon": "assets/block_state_analyzer/icon.png",
   "entrypoints": {
     "client": [
       "dev.codex.blockstateanalyzer.BlockStateAnalyzer"
@@ -12,7 +13,7 @@
   },
   "depends": {
     "fabricloader": ">=0.14.0",
-    "minecraft": "1.20.4",
+    "minecraft": ["1.20.1", "1.20.2", "1.20.3", "1.20.4", "1.20.5", "1.20.6", "1.21", "1.21.1"],
     "java": ">=17"
   }
 }

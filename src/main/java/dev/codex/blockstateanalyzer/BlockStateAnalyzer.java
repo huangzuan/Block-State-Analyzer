@@ -88,8 +88,11 @@ public final class BlockStateAnalyzer implements ClientModInitializer {
             Json json = new Json(writer);
             json.objectStart();
             json.field("generated_at", Instant.now().toString());
-            json.field("minecraft_version", "1.20.4");
-            json.field("loader", "Fabric");
+            FabricLoader loader = FabricLoader.getInstance();
+            String minecraftVersion = loader.getModContainer("minecraft")
+                    .orElseThrow().getMetadata().getVersion().getFriendlyString();
+            json.field("minecraft_version", minecraftVersion);
+            json.field("loader", loader.isModLoaded("quilt_loader") ? "Quilt" : "Fabric");
             json.field("total_blocks", report.totalBlocks);
             json.field("total_block_states", report.totalStates);
 

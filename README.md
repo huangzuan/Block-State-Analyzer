@@ -1,9 +1,9 @@
 # Block State Analyzer
-![Minecraft Version](https://img.shields.io/badge/Minecraft-1.20.4-brightgreen)
-![Mod Loader](https://img.shields.io/badge/Loader-Fabric-blue)
+![Minecraft Versions](https://img.shields.io/badge/Minecraft-1.20.1_to_1.21.1-brightgreen)
+![Mod Loaders](https://img.shields.io/badge/Loader-Fabric%20%7C%20Quilt-blue)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-Block State Analyzer is a client-only diagnostic mod for Minecraft 1.20.4 on Fabric.
+Block State Analyzer is a client-only diagnostic mod for Minecraft on Fabric and Quilt.
 It reports how many blocks and block states are registered by each mod namespace.
 This is useful when investigating unusually high memory usage during startup.
 
@@ -27,9 +27,9 @@ block list, and top-100 list.
 
 ## Requirements
 
-- Minecraft 1.20.4
-- Fabric Loader 0.20.1 or newer
-- Java 17 or newer
+- Minecraft 1.20.1 through 1.20.6, 1.21, or 1.21.1
+- Fabric Loader or Quilt Loader for your Minecraft version
+- Java 17 for Minecraft 1.20.1 through 1.20.4, or Java 21 for 1.20.5 through 1.21.1
 
 ## Build
 
@@ -42,13 +42,14 @@ Run this command from the project directory:
 The distributable JAR is created at:
 
 ```text
-build/libs/block-state-analyzer-0.1.jar
+build/libs/block-state-analyzer-0.2.jar
 ```
 
 ## Installation
 
-Copy the JAR into the `mods` folder of a Minecraft 1.20.4 Fabric instance, then
-start the client. No server installation is required.
+Copy the same JAR into the `mods` folder of any supported Fabric or Quilt instance,
+then start the client. No server installation is required. If Mod Menu is installed,
+it displays the icon bundled with the mod.
 
 ## License
 
