@@ -1,5 +1,5 @@
 # Block State Analyzer
-![Minecraft Versions](https://img.shields.io/badge/Minecraft-1.20.1_to_1.21.1-brightgreen)
+![Minecraft Versions](https://img.shields.io/badge/Minecraft-1.20_to_1.21.1-brightgreen)
 ![Mod Loaders](https://img.shields.io/badge/Loader-Fabric%20%7C%20Quilt-blue)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
@@ -27,9 +27,9 @@ block list, and top-100 list.
 
 ## Requirements
 
-- Minecraft 1.20.1 through 1.20.6, 1.21, or 1.21.1
+- Minecraft 1.20 through 1.20.6, 1.21, or 1.21.1
 - Fabric Loader or Quilt Loader for your Minecraft version
-- Java 17 for Minecraft 1.20.1 through 1.20.4, or Java 21 for 1.20.5 through 1.21.1
+- Java 17 for Minecraft 1.20 through 1.20.4, or Java 21 for 1.20.5 through 1.21.1
 
 ## Build
 
