@@ -1,4 +1,8 @@
 # Block State Analyzer
+![Minecraft Version](https://img.shields.io/badge/Minecraft-1.20.4-brightgreen)
+![Mod Loader](https://img.shields.io/badge/Loader-Fabric-blue)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+[![Modrinth](https://img.shields.io/badge/Modrinth-Visit-1bd96a?logo=modrinth&logoColor=white)](https://modrinth.com/mod/death_back)
 
 Block State Analyzer is a client-only diagnostic mod for Minecraft 1.20.4 on Fabric.
 It reports how many blocks and block states are registered by each mod namespace.
