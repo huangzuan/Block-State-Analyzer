@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "block_state_analyzer",
+  "version": "${version}",
+  "name": "Block State Analyzer",
+  "description": "Reports registered blocks and block states by mod namespace.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.codex.blockstateanalyzer.BlockStateAnalyzer"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.20.4",
+    "java": ">=17"
+  }
+}
